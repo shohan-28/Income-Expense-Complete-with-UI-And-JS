@@ -1,0 +1,54 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <section class="h-auto w-full container mx-auto border-5 border-blue-200">
+        <p class="h-[40px] w-full bg-blue-100 text-xl font-bold flex justify-center items-center">Income & Expense Tracker
+            </p>
+        <div class="h-[400px] w-full flex justify-center items-center ">
+
+            <div class="flex flex-col space-y-5">
+
+
+                <select id="type" class="h-[50px] w-[300px] border border-blue-500 rounded-md">
+                    <div class="flex flex-col justify-center items-center ">
+                        <option value="income">income</option>
+                        <option value="expense">Expense</option>
+                    </div>
+                </select>
+                <input id="input-income" class="h-[50px] w-[300px] border border-blue-500 rounded-md px-2"
+                    placeholder="ex: Description">
+
+                <input id="input-income" class="h-[50px] w-[300px] border border-blue-500 rounded-md px-2"
+                    placeholder="ex: Amount">
+
+                <button class="text-white h-[50px] w-[300px] rounded-lg bg-blue-500">Add Transaction</button>
+                <div id="lists-income"></div>
+            </div>
+        </div>
+
+        <div>
+            <p class="h-[40px] w-full bg-blue-100 text-xl font-bold flex justify-center items-center">Total Transaction
+            </p>
+            <br>
+            <br>
+            <div class="px-5">
+                <p class="font-bold text-red-500 text-xl">Summary</p>
+                <br>
+                <p>Total income:</p>
+                <p>Total Expense:</p>
+                <p>Total Balance:</p>
+            </div>
+
+        </div>
+
+    </section>
+</body>
+
+</html>
