@@ -9,46 +9,54 @@
 
 <body>
     <section class="h-auto w-full container mx-auto border-5 border-blue-200">
-        <p class="h-[40px] w-full bg-blue-100 text-xl font-bold flex justify-center items-center">Income & Expense Tracker
-            </p>
+        <p class="h-[40px] w-full bg-blue-100 text-2xl font-bold flex justify-center items-center">Income & Expense
+            Tracker
+        </p>
         <div class="h-[400px] w-full flex justify-center items-center ">
 
             <div class="flex flex-col space-y-5">
 
-
-                <select id="type" class="h-[50px] w-[300px] border border-blue-500 rounded-md">
-                    <div class="flex flex-col justify-center items-center ">
+                <select id="type" class="h-[50px] w-[300px] border-b border-blue-500 rounded-md">
+                    
                         <option value="income">income</option>
                         <option value="expense">Expense</option>
-                    </div>
+                    
                 </select>
                 <input id="input-income" class="h-[50px] w-[300px] border border-blue-500 rounded-md px-2"
                     placeholder="ex: Description">
 
-                <input id="input-income" class="h-[50px] w-[300px] border border-blue-500 rounded-md px-2"
+                <input id="input-amount" class="h-[50px] w-[300px] border border-blue-500 rounded-md px-2"
                     placeholder="ex: Amount">
 
-                <button class="text-white h-[50px] w-[300px] rounded-lg bg-blue-500">Add Transaction</button>
-                <div id="lists-income"></div>
+                <button id="button"
+                    class="text-white h-[50px] w-[300px] rounded-lg bg-blue-500 hover:bg-blue-400 cursor-pointer">Add
+                    Transaction</button>
+                    
             </div>
         </div>
 
         <div>
-            <p class="h-[40px] w-full bg-blue-100 text-xl font-bold flex justify-center items-center">Total Transaction
+            <p class="h-[40px] w-full bg-blue-100 text-xl font-bold flex justify-center items-center text-red-400">Records</p>
+            <div id="lists-record" class="pl-5"></div>
+            <br>
+
+            <p class="h-[40px] w-full bg-blue-100 text-xl font-bold flex justify-center items-center ">Total Transaction
             </p>
             <br>
             <br>
-            <div class="px-5">
+            <div class="px-5 pb-2">
                 <p class="font-bold text-red-500 text-xl">Summary</p>
                 <br>
-                <p>Total income:</p>
-                <p>Total Expense:</p>
-                <p>Total Balance:</p>
+                <p id="total-income">Total income: 0</p>
+                <p id="total-expense">Total Expense: 0</p>
+                <p id="total-balance">Total Balance: 0</p>
             </div>
 
         </div>
 
     </section>
+
+    <script src="./index.js"></script>
 </body>
 
 </html>
